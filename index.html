@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EverAfter Weddings | Planning & Design</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>EverAfter Weddings</h1>
+    <p>Crafting timeless celebrations tailored to your love story.</p>
+  </header>
+
+  <main>
+    <section id="services" class="container">
+      <h2>Our Services</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Full Venue Styling</h3>
+          <p>Complete floral design, lighting, and custom table setups.</p>
+          <span class="price">$2,500</span>
+        </div>
+        <div class="card">
+          <h3>Catering & Cake</h3>
+          <p>Three-course gourmet dining and bespoke tiered wedding cake.</p>
+          <span class="price">$4,000</span>
+        </div>
+        <div class="card">
+          <h3>Photography & Video</h3>
+          <p>Full-day coverage, drone footage, and edited highlight film.</p>
+          <span class="price">$3,000</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="packages" class="container">
+      <h2>Wedding Packages</h2>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Silver ($5,000)</th>
+              <th>Gold ($9,500)</th>
+              <th>Platinum ($15,000)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Day-of Coordination</td>
+              <td>Included</td>
+              <td>Included</td>
+              <td>Included</td>
+            </tr>
+            <tr>
+              <td>Vendor Management</td>
+              <td>Up to 3 Vendors</td>
+              <td>Unlimited</td>
+              <td>Unlimited + VIP</td>
+            </tr>
+            <tr>
+              <td>Custom Floral &amp; Decor</td>
+              <td>Basic</td>
+              <td>Full Venue</td>
+              <td>Luxury Bespoke</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="planner-tools" class="container split-grid">
+      <div class="tool-box">
+        <h2>Estimate Your Budget</h2>
+        <p>Select the services you need:</p>
+        <label><input type="checkbox" class="service-check" value="2500"> Venue Styling ($2,500)</label>
+        <label><input type="checkbox" class="service-check" value="4000"> Catering &amp; Cake ($4,000)</label>
+        <label><input type="checkbox" class="service-check" value="3000"> Photography &amp; Video ($3,000)</label>
+        <label><input type="checkbox" class="service-check" value="1200"> Live Band / DJ ($1,200)</label>
+        <h3>Estimated Total: $<span id="total-budget">0</span></h3>
+      </div>
+
+      <div class="tool-box">
+        <h2>Wedding Countdown</h2>
+        <label for="wedding-date">Choose your wedding date:</label>
+        <input type="date" id="wedding-date">
+        <div id="countdown-display" class="countdown">Select a future date above</div>
+      </div>
+    </section>
+
+    <section id="consultation" class="container">
+      <h2>Book a Free Consultation</h2>
+      <form id="booking-form" novalidate>
+        <div class="form-group">
+          <label for="client-name">Full Name *</label>
+          <input type="text" id="client-name" placeholder="Jane Doe">
+        </div>
+        <div class="form-group">
+          <label for="client-email">Email Address *</label>
+          <input type="email" id="client-email" placeholder="jane@example.com">
+        </div>
+        <div class="form-group">
+          <label for="event-date">Preferred Event Date *</label>
+          <input type="date" id="event-date">
+        </div>
+        <button type="submit">Request Consultation</button>
+        <p id="form-feedback" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
