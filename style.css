@@ -1,0 +1,159 @@
+:root {
+  --burgundy: #6f1d1b;
+  --blush: #f8eeee;
+  --cream: #fffaf5;
+  --gold: #c49a5a;
+  --text: #352b2b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--text);
+  background: var(--cream);
+  line-height: 1.6;
+}
+
+header {
+  padding: 3.5rem 1rem;
+  text-align: center;
+  color: white;
+  background: var(--burgundy);
+}
+
+header h1 {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+}
+
+header p {
+  margin: 0.5rem 0 0;
+  font-size: 1.1rem;
+}
+
+.container {
+  width: min(1100px, calc(100% - 2rem));
+  margin: 3rem auto;
+}
+
+h2 {
+  color: var(--burgundy);
+  text-align: center;
+}
+
+.card-grid,
+.split-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.card-grid {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.card,
+.tool-box {
+  padding: 1.5rem;
+  border: 1px solid #ead9d0;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 6px 18px rgba(80, 45, 35, 0.08);
+}
+
+.price {
+  color: var(--burgundy);
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th,
+td {
+  padding: 0.9rem;
+  border: 1px solid #dfcfc6;
+  text-align: left;
+}
+
+th {
+  color: white;
+  background: var(--burgundy);
+}
+
+.split-grid {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.tool-box label {
+  display: block;
+  margin: 0.35rem 0;
+}
+
+input {
+  padding: 0.65rem;
+  border: 1px solid #bdaaa1;
+  border-radius: 5px;
+  font: inherit;
+}
+
+.tool-box input[type="date"],
+.form-group input {
+  width: 100%;
+  margin-top: 0.25rem;
+}
+
+.countdown {
+  margin-top: 1rem;
+  color: var(--burgundy);
+  font-weight: bold;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: bold;
+}
+
+button {
+  padding: 0.75rem 1.25rem;
+  border: 0;
+  border-radius: 5px;
+  color: white;
+  background: var(--burgundy);
+  cursor: pointer;
+  font: inherit;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #501210;
+}
+
+#form-feedback {
+  min-height: 1.5rem;
+  font-weight: bold;
+}
+
+.success {
+  color: #26734d;
+}
+
+.error {
+  color: #b3261e;
+}
