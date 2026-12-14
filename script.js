@@ -7,7 +7,7 @@ function updateBudget() {
   }, 0);
 
   budgetTotal.textContent = total.toLocaleString("en-KE", { style: "currency",
-    currency: "KSH",
+    currency: "KES",
     minimumFractionDigits: 0 // Optional: Remove decimal places for whole numbers
   });
 }
